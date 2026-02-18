@@ -1,0 +1,35 @@
+.post-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-left: 3px solid #6c63ff;
+  transition: all 0.2s ease;
+}
+
+.post-item:hover {
+  box-shadow: 0 4px 14px rgba(108, 99, 255, 0.12);
+  transform: translateX(3px);
+}
+
+.post-item__id {
+  font-size: 11px;
+  font-weight: 700;
+  color: #6c63ff;
+  background: #f0eeff;
+  padding: 2px 7px;
+  border-radius: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.post-item__title {
+  margin: 0;
+  font-size: 14px;
+  color: #333;
+  line-height: 1.5;
+  text-transform: capitalize;
+}

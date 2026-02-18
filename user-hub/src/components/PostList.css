@@ -1,0 +1,65 @@
+.post-list {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.post-list--state {
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  gap: 12px;
+  font-size: 15px;
+}
+
+.post-list__spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid #f0eeff;
+  border-top-color: #6c63ff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.post-list__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 4px 0;
+}
+
+.post-list__title span {
+  color: #6c63ff;
+}
+
+.post-list__count {
+  font-size: 13px;
+  color: #aaa;
+  margin: 0 0 16px 0;
+}
+
+.post-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  flex: 1;
+  padding-right: 4px;
+}
+
+.post-list__items::-webkit-scrollbar {
+  width: 4px;
+}
+
+.post-list__items::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.post-list__items::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 4px;
+}

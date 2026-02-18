@@ -1,0 +1,36 @@
+.user-list {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.user-list__title {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #aaa;
+  margin: 0 0 16px 4px;
+}
+
+.user-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  flex: 1;
+  padding-right: 4px;
+}
+
+.user-list__items::-webkit-scrollbar {
+  width: 4px;
+}
+
+.user-list__items::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.user-list__items::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 4px;
+}
